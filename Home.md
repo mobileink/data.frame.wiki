@@ -4,6 +4,8 @@ Data frames usually contain some metadata in addition to data; for example, colu
 
 Statistical data is often - usually, in fact - messy.  To be useful a data frame API must provide means for dealing with incoming data that violates the (usually implicit) integrity constraints of the row and column types.  Obvious examples include typos ("Maale" instead of "Male") and range violations (e.g. 17 < Age < 65).  Missing data is also common, and may be represented in a variety of ways, such as using "NA" or some value that would not normally occur, such as 9999 for a missing Age datum.  So a critically important feature of data frames is explicit management of missing data.  For example, R supports "NA" as a kind of data type, and many of its statistical functions support an "na.rm" parameter, which tells the function to ignore records with missing values.
 
+(TODO: datasets vs dataframes.  Some statistical software uses the term "dataset" where R (and others, presumably on R's example) use "dataframe".)
+
 Dataframes in other languages:
 
 * [R](http://www.r-project.org/): `dataframe` is a quasi-builtin data type in R.  Technically, it is not a primitive; the language definition mentions "Data frame objects" only in passing: "A data frame is a list of vectors, factors, and/or matrices all having the same length (number of rows in the case of matrices). In addition, a data frame generally has a names attribute labeling the variables and a row.names attribute for labeling the cases."  Vectors, lists, and "factors" are primitive; matrices and dataframes are not.  But in practice the dataframe is central to R.  A web search will produce many tutorials on working with dataframes, e.g.
