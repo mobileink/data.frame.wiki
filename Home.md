@@ -6,11 +6,11 @@ Statistical data is often - usually, in fact - messy.  To be useful a data frame
 
 Dataframes in other languages:
 
-* [Julia](http://julialang.org/): [DataFrames.lj](http://juliastats.github.io/DataFrames.jl/)
 * [R](http://www.r-project.org/): `dataframe` is a quasi-builtin data type in R.  Technically, it is not a primitive; the language definition mentions "Data frame objects" only in passing: "A data frame is a list of vectors, factors, and/or matrices all having the same length (number of rows in the case of matrices). In addition, a data frame generally has a names attribute labeling the variables and a row.names attribute for labeling the cases."  Vectors, lists, and "factors" are primitive; matrices and dataframes are not.  But in practice the dataframe is central to R.  A web search will produce many tutorials on working with dataframes, e.g.
  * [Data Frames](http://ww2.coastal.edu/kingw/statistics/R-tutorials/dataframes.html)
  * [R Programming/Working with data frames](http://en.wikibooks.org/wiki/R_Programming/Working_with_data_frames)
  * [R Tutorial: Data Frame](http://www.r-tutor.com/r-introduction/data-frame)
+* [Julia](http://julialang.org/): [DataFrames.lj](http://juliastats.github.io/DataFrames.jl/)
 * [Python]()
  * [Pandas](http://pandas.pydata.org/pandas-docs/stable/index.html): data analysis toolkit
    * [DataFrame](http://pandas.pydata.org/pandas-docs/stable/dsintro.html#dataframe)
