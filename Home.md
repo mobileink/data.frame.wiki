@@ -14,6 +14,6 @@ Other Clojure Data libraries:
 * [data.generators](https://github.com/clojure/data.generators)
 * [data.json](https://github.com/clojure/data.json)
 * [data.priority-map](https://github.com/clojure/data.priority-map)
+* [data.xml](https://github.com/clojure/data.xml)
 * [data.zip](https://github.com/clojure/data.zip)
-* [data.zml](https://github.com/clojure/data.xml)
 * [java.data](https://github.com/clojure/java.data)
