@@ -14,9 +14,9 @@ Dataframes in other languages:
  * [R Tutorial: Data Frame](http://www.r-tutor.com/r-introduction/data-frame)
 * [Julia](http://julialang.org/): [DataFrames.lj](http://juliastats.github.io/DataFrames.jl/)
 * [Python]()
- * [Pandas](http://pandas.pydata.org/pandas-docs/stable/index.html): data analysis toolkit
-   * [DataFrame](http://pandas.pydata.org/pandas-docs/stable/dsintro.html#dataframe)
- * [pydataframe](https://code.google.com/p/pydataframe/)
+  * [Pandas](http://pandas.pydata.org/pandas-docs/stable/index.html): data analysis toolkit
+    * [DataFrame](http://pandas.pydata.org/pandas-docs/stable/dsintro.html#dataframe)
+  * [pydataframe](https://code.google.com/p/pydataframe/)
 * [Go](http://golang.org/) : [package dataframe](http://godoc.org/github.com/akualab/dataframe)
 * [Octave](https://www.gnu.org/software/octave/) : [Dataframe](http://octave.sourceforge.net/dataframe/) "Data manipulation toolbox similar to R data.frame"
 * [F#](http://fsharp.org/) :  [Deedle](http://blogs.msdn.com/b/fsharpteam/archive/2013/11/13/announcing-deedle-data-frame-and-time-series-package-for-exploratory-data-programming-with-f-and-c.aspx) "for Data Frame and Time Series programming with F# and C#...Data Frame programming is fast becoming the "standard" way of doing multi-dimensional and statistical data processing in systems such as R, Python and now .NET."
